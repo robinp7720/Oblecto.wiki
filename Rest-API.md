@@ -26,6 +26,7 @@
 Returns an episode object of the next episode from the episode with id \:id
 
 ## User management
+USER MANAGEMENT IS NOT YET IMPLEMENTED
 ### ```GET``` /users
 Retrieve a list of usernames along with their ids, emails, names and creation dates
 ### ```GET``` /user/:username
