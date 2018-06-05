@@ -20,10 +20,10 @@ THIS HAS NOT YET BEEN IMPLEMENTED
 Upload a poster for the movie with the specifed ID
 ### ```GET``` /movie/:id/fanart
 Get fanart for the movie with the specifed ID
+### ```PUT``` /movie/:id/fanart
 THIS HAS NOT YET BEEN IMPLEMENTED
 
 
-### ```PUT``` /movie/:id/fanart
 Upload fanart for the movie with the specifed ID
 ### ```GET``` /movie/:id/info
 ### ```GET``` /movie/:id/play
