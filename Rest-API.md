@@ -25,6 +25,24 @@
 ### ```GET``` /episode/:id/next
 Returns an episode object of the next episode from the episode with id \:id
 
+## User management
+### ```GET``` /users
+Retrieve a list of usernames along with their ids, emails, names and creation dates
+### ```GET``` /user/:username
+Retrieve information about a single user including their username, email, name and creation date
+### ```DELETE``` /user/:username
+Delete user with a given username
+### ```PUT``` /user
+Request body must include:
+```json
+{
+   username: "hunter",
+   password: "hunter12" // Will be stored hashed in the database. Can also be left clear to allow passwordless login
+   email:    "email@example.org" // Unused for now. Will be used in the future
+   name:     "Hunter"
+}
+```
+
 ## miscellaneous
 ### ```GET``` /watching
 Returns a list of episode objects which have a progress of less then 90% but have been actively tracked before.
