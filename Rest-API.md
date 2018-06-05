@@ -1,29 +1,30 @@
-## /shows/
-### /shows/list/:sorting/:order
+## TV Show listings
+### ```GET``` /shows/list/:sorting/:order
 
-## /series/
-### /series/:id/info
-### /series/:id/index
-### /series/:id/episodes
-### /series/:id/poster
+## TV Show info
+### ```GET``` /series/:id/info
+### ```GET``` /series/:id/index
+### ```GET``` /series/:id/episodes
+### ```GET``` /series/:id/poster
 
-## /movies/
-### /movies/list/:sorting/:order
+## Movie Listings
+### ```GET``` /movies/list/:sorting/:order
 
-## /movie/
-### /movie/:id/poster
-### /movie/:id/fanart
-### /movie/:id/info
-### /movie/:id/play
+## Movie info
+### ```GET``` /movie/:id/poster
+### ```GET``` /movie/:id/fanart
+### ```GET``` /movie/:id/info
+### ```GET``` /movie/:id/play
 
-## /episodes/
-### /episodes/list/:sorting/:order
+## Episode listings
+### ```GET``` /episodes/list/:sorting/:order
 
-## /episode/
-### /episode/:id/image.png
-### /episode/:id/play
-### /episode/:id/next
+## Episode Info
+### ```GET``` /episode/:id/image.png
+### ```GET``` /episode/:id/play
+### ```GET``` /episode/:id/next
 Returns an episode object of the next episode from the episode with id \:id
 
-## /watching
+## miscellaneous
+### ```GET``` /watching
 Returns a list of episode objects which have a progress of less then 90% but have been actively tracked before.
