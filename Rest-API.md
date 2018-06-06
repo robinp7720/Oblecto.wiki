@@ -52,11 +52,10 @@ Retrieve a list of usernames along with their ids, emails, names and creation da
 Retrieve information about a single user including their username, email, name and creation date
 ### ```DELETE``` /user/:username
 Delete user with a given username
-### ```PUT``` /user
+### ```PUT``` /user/:username
 Request body must include:
 ```json
 {
-   username: "hunter",
    password: "hunter12" // Will be stored hashed in the database. Can also be left clear to allow passwordless login
    email:    "email@example.org" // Unused for now. Will be used in the future
    name:     "Hunter"
