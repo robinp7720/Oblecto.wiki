@@ -26,7 +26,7 @@ THIS HAS NOT YET BEEN IMPLEMENTED
 
 Upload fanart for the movie with the specifed ID
 ### ```GET``` /movie/:id/info
-### ```GET``` /movie/:id/play
+### ```GET``` /movie/:id/play?containers=mp4,mkv,avi
 
 ## Episode listings
 ### ```GET``` /episodes/list/:sorting/:order
