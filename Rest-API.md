@@ -45,7 +45,6 @@ Steam a video file of the episode with the specified ID
 Returns an episode object of the next episode from the episode with id \:id
 
 ## User management
-USER MANAGEMENT IS NOT YET IMPLEMENTED
 ### ```GET``` /users
 Retrieve a list of usernames along with their ids, emails, names and creation dates
 ### ```GET``` /user/:username
@@ -62,6 +61,14 @@ Request body must include:
 }
 ```
 
-## miscellaneous
+## Settings
+### ```POST``` /settings/maintenance/index/:library
+Request an indexing of a media library folders of a specific type.
+```:library may be one of "tvshows", "movies" or "all"```
+### ```POST``` /settings/maintenance/tvshows/download/art
+Request a downloading of all artwork relating to tv shows
+
+
+## Miscellaneous
 ### ```GET``` /watching
 Returns a list of episode objects which have a progress of less then 90% but have been actively tracked before.
