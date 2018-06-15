@@ -2,13 +2,13 @@ Along with the REST API, Oblecto also supports a websocket based api over Socket
 
 ### Authentication
 Channel: ```authenticate```    
-Message: ``` {
+Message: ```json {
     token: "JWT token retrieved from the REST API"
 } ```
 
 ### Tracking
 Channel: ```playing```    
-Message: ``` {
+Message: ```json {
     episodeId: "id of episode | only needed if tracking episode",
     movieId: "id of the movie | only needed if tracking movie",
     progress: "percentage watched of video",
