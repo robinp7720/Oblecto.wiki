@@ -8,7 +8,7 @@ Message: ```json {
 
 ### Tracking
 Channel: ```playing```    
-Message: ```json {
+Message: ```js {
     episodeId: "id of episode | only needed if tracking episode",
     movieId: "id of the movie | only needed if tracking movie",
     progress: "percentage watched of video",
