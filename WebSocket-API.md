@@ -5,7 +5,7 @@ Channel: ```authenticate```
 Message: 
 ```json
 {
-    token: "JWT token retrieved from the REST API"
+    "token": "JWT token retrieved from the REST API"
 }
 ```
 
@@ -14,9 +14,9 @@ Channel: ```playing```
 Message:
 ```json
 {
-    episodeId: "id of episode | only needed if tracking episode",
-    movieId: "id of the movie | only needed if tracking movie",
-    progress: "percentage watched of video",
-    time: "seconds since start of video"
+    "episodeId": "id of episode | only needed if tracking episode",
+    "movieId": "id of the movie | only needed if tracking movie",
+    "progress": "percentage watched of video",
+    "time": "seconds since start of video"
 }
 ```
