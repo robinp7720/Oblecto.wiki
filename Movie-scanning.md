@@ -1,0 +1,1 @@
+Movie scanning within Oblecto is not very lenient towards the naming of movies. There are two names within the movie scanner which are searched for within TMDB. The first name used for identification is the name of the file itself. The second name used, if the name of the file failed, is the name of the parent directory.
