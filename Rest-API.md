@@ -45,8 +45,10 @@ Steam a video file of the episode with the specified ID
 Returns an episode object of the next episode from the episode with id \:id
 
 ## User management
+
 ### ```GET``` /users
 Retrieve a list of usernames along with their ids, emails, names and creation dates
+
 ### ```POST``` /user
 Endpoint to create a new user     
 Request body must include:
@@ -57,6 +59,7 @@ Request body must include:
    name:     "Hunter",
    username: "hunter"
 }
+```
 
 ### ```GET``` /user/:id
 Retrieve information about a single user including their username, email, name and creation date
