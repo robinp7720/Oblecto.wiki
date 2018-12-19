@@ -47,17 +47,30 @@ Returns an episode object of the next episode from the episode with id \:id
 ## User management
 ### ```GET``` /users
 Retrieve a list of usernames along with their ids, emails, names and creation dates
-### ```GET``` /user/:username
-Retrieve information about a single user including their username, email, name and creation date
-### ```DELETE``` /user/:username
-Delete user with a given username
-### ```PUT``` /user/:username
+### ```POST``` /user
+Endpoint to create a new user     
 Request body must include:
 ```json
 {
    password: "hunter12" // Will be stored hashed in the database. Can also be left clear to allow passwordless login
    email:    "email@example.org" // Unused for now. Will be used in the future
-   name:     "Hunter"
+   name:     "Hunter",
+   username: "hunter"
+}
+
+### ```GET``` /user/:id
+Retrieve information about a single user including their username, email, name and creation date
+### ```DELETE``` /user/:id
+Delete user with a given username
+### ```PUT``` /user/:id
+Modify a certain user (changing email, password or name)
+Request body must include:
+```json
+{
+   password: "hunter12" // Will be stored hashed in the database. Can also be left clear to allow passwordless login
+   email:    "email@example.org" // Unused for now. Will be used in the future
+   name:     "Hunter",
+   username: "hunter"
 }
 ```
 
