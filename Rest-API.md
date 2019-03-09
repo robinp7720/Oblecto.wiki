@@ -1,6 +1,9 @@
 ## TV Show listings
 ### ```GET``` /shows/list/:sorting/:order
 
+### ```GET``` /shows/search/:query
+Search for TV Shows by name with the specified query
+
 ## TV Show info
 ### ```GET``` /series/:id/info
 ### ```GET``` /series/:id/index
@@ -9,6 +12,12 @@
 
 ## Movie Listings
 ### ```GET``` /movies/list/:sorting/:order
+
+### ```GET``` /movies/watching
+Get a list of all movies which have a tracking progress of less then 90%
+
+### ```GET``` /movies/search/:query
+Search for movies by name with the specified query
 
 ## Movie info
 ### ```GET``` /movie/:id/poster
@@ -30,6 +39,13 @@ Upload fanart for the movie with the specifed ID
 
 ## Episode listings
 ### ```GET``` /episodes/list/:sorting/:order
+
+### ```GET``` /episodes/watching
+Get a list of all episodes which have a tracking progress of less then 90%
+
+### ```GET``` /episodes/search/:query
+Search for episodes by name with the specified query
+
 
 ## Episode Info
 ### ```GET``` /episode/:id/banner
@@ -83,8 +99,3 @@ Request an indexing of a media library folders of a specific type.
 ```:library may be one of "tvshows", "movies" or "all"```
 ### ```POST``` /settings/maintenance/tvshows/download/art
 Request a downloading of all artwork relating to tv shows
-
-
-## Miscellaneous
-### ```GET``` /watching
-Returns a list of episode objects which have a progress of less then 90% but have been actively tracked before.
