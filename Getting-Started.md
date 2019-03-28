@@ -6,7 +6,7 @@ When not installing through docker, please install the requirements shown in [In
 ## Install from NPM
 Install from npm using
 ```
-sudo npm install -g oblecto
+sudo npm install -g oblecto --unsafe-perm
 ```
 This will install Oblecto to your path, allowing you to start Oblecto simply by running ```oblecto``` in your terminal.
 
