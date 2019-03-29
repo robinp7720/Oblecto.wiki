@@ -1,6 +1,6 @@
 ## Archlinux
 ```
-pacman -S avahi
+pacman -S ffmpeg avahi nodejs npm
 ```
 
 ## Fedora
