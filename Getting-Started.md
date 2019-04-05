@@ -13,7 +13,7 @@ This will install Oblecto to your path, allowing you to start Oblecto simply by 
 ## Install from GIT
 If you wish to assist in the development of Oblecto, checkout the repo using
 ```
-git clone https://github.com/robinp7720/Oblecto.git --recurse-submodules
+git clone --recurse-submodules https://github.com/robinp7720/Oblecto.git
 ```
 
 After checkout, install all dependencies and compile the front end using
