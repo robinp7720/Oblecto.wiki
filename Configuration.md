@@ -5,6 +5,10 @@ From lowest to highest priority:
 3. /etc/oblecto/config.json
 4. $HOME/.oblecto.json
 
+It is recommended to use ```/etc/oblecto/config.json``` if you intend to run Oblecto as a service. All paths defined within the config are relative to the installation folder. It is recommended to use absolute paths for library definitions.
+
+After the configuration file has been created and edited, run ```oblecto init``` to setup the required databases and tables for Oblecto. After this, the Oblecto server can be started.
+
 ## Default config
 ```
 {
