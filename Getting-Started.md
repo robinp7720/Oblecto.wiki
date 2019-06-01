@@ -11,7 +11,12 @@ sudo npm install -g oblecto --unsafe-perm
 
 >**--unsafe-perm** is required as bcrypt need to be compiled on the host machine. bcrypt is used for password authentication.
 
-This will install Oblecto to your path, allowing you to start Oblecto simply by running ```oblecto``` in your terminal.
+This will install Oblecto to your path, making the ```oblecto``` command available to you. Before running Oblecto, you must configure Oblecto according to your database installation and library paths.
+
+To start Oblecto, run:
+```
+oblecto start
+```
 
 ## Install from GIT
 If you wish to assist in the development of Oblecto, checkout the repo using
