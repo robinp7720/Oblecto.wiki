@@ -23,16 +23,10 @@ Search for movies by name with the specified query
 ### ```GET``` /movie/:id/poster
 Get the poster for the movie with the specifed ID
 ### ```PUT``` /movie/:id/poster
-THIS HAS NOT YET BEEN IMPLEMENTED
-
-
 Upload a poster for the movie with the specifed ID
 ### ```GET``` /movie/:id/fanart
 Get fanart for the movie with the specifed ID
 ### ```PUT``` /movie/:id/fanart
-THIS HAS NOT YET BEEN IMPLEMENTED
-
-
 Upload fanart for the movie with the specifed ID
 ### ```GET``` /movie/:id/info
 ### ```GET``` /movie/:id/play?containers=mp4,mkv,avi
@@ -51,9 +45,6 @@ Search for episodes by name with the specified query
 ### ```GET``` /episode/:id/banner
 Get the banner for the episode with the specified ID
 ### ```PUT``` /episode/:id/banner
-THIS HAS NOT YET BEEN IMPLEMENTED
-
-
 Manually upload a custom banner for an episode
 ### ```GET``` /episode/:id/play
 Steam a video file of the episode with the specified ID
