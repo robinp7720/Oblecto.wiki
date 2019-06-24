@@ -24,13 +24,13 @@ If you wish to assist in the development of Oblecto, checkout the repo using
 git clone --recurse-submodules https://github.com/robinp7720/Oblecto.git
 ```
 
-After checkout, install all dependencies and compile the front end using
+After checkout, install all dependencies using
 
 ```
 npm install
 ```
 
-Run ```npm run build:web``` to rebuild the frontend when updating
+Run ```npm run build:web``` to build the frontend for Oblecto
 
 Now to start Oblecto, run
 
