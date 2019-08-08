@@ -19,7 +19,7 @@ When installing ffmpeg, be sure to enable ```LAME``` support if you wish to make
 
 Install the other dependencies through pkg using:
 ```
-pkg install node10 npm-node10 avahi avahi-libdns
+pkg install node10 npm-node10 avahi avahi-libdns python
 ```
 
 > The dns_sd header file is located in the wrong location on freebsd/freenas. Without the file in the correct location the mdns module used within Oblecto for network discoverability will not be able to compile and an error will occur upon installation
