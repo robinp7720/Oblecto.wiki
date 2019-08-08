@@ -19,5 +19,5 @@ When installing ffmpeg, be sure to enable ```LAME``` support if you wish to make
 
 Install the other dependencies through pkg using:
 ```
-pkg install node10 npm-node10 avahi
+pkg install node10 npm-node10 avahi avahi-libdns
 ```
