@@ -74,7 +74,7 @@ Retrieve information about a single user including their username, email, name a
 Delete user with a given username
 ### ```PUT``` /user/:id
 Modify a certain user (changing email, password or name)
-Request body must include:
+Request body may include any of the following:
 ```json
 {
    password: "hunter12" // Will be stored hashed in the database. Can also be left clear to allow passwordless login
