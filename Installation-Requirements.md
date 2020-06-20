@@ -8,9 +8,15 @@ pacman -S ffmpeg avahi nodejs npm node-gyp
 dnf install ffmpeg avahi-compat-libdns_sd-devel nodejs
 ```
 
-## FreeNAS
-To install Oblecto onto FreeNAS, some dependencies must be installed from the ports collection
+## FreeBSD/FreeNAS
+To install Oblecto onto FreeNAS, some dependencies must be installed from the ports collection.
+First you have to pull the ports repos:
 ```
+portsnap fetch extract
+```
+Then to compile and install ffmpeg and libvips from ports, run:
+
+```cd /usr/ports/graphics/vips/ && make install clean
 cd /usr/ports/multimedia/ffmpeg
 make install clean
 ```
