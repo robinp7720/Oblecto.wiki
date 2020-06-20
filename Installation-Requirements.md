@@ -19,6 +19,9 @@ Then to compile and install ffmpeg and libvips from ports, run:
 ```
 cd /usr/ports/graphics/vips/ && make install clean
 cd /usr/ports/multimedia/ffmpeg && make install clean
+cd /usr/ports/www/node && make install clean
+cd /usr/ports/www/npm && make install clean
+cd /usr/ports/multimedia/py-guessit && make install clean
 ```
 
 When installing ffmpeg, be sure to enable ```LAME``` support if you wish to make use of remuxing and transcoding. The pre-built package available through the ```pkg``` utility does not provide LAME support. LAME is required for the mp3 codec which is the default audio codec used within Oblecto.
