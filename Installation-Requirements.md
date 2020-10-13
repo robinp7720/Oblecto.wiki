@@ -21,15 +21,11 @@ cd /usr/ports/graphics/vips/ && make install clean
 cd /usr/ports/multimedia/ffmpeg && make install clean
 cd /usr/ports/www/node && make install clean
 cd /usr/ports/www/npm && make install clean
+cd /usr/ports/lang/python && make install clean
 cd /usr/ports/multimedia/py-guessit && make install clean
 ```
 
 When installing ffmpeg, be sure to enable ```LAME``` support if you wish to make use of remuxing and transcoding. The pre-built package available through the ```pkg``` utility does not provide LAME support. LAME is required for the mp3 codec which is the default audio codec used within Oblecto.
-
-Install the other dependencies through pkg using:
-```
-pkg install node10 npm-node10 avahi avahi-libdns python
-```
 
 > several header files are located in the wrong location on freebsd/freenas. Without the files in the correct location native bindings will not be able to compile
 
