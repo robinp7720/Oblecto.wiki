@@ -38,8 +38,48 @@ Now to start Oblecto, run
 npm start
 ```
 
-## Install using docker
-Coming soon
+## Install Using Docker
+
+*Note: these instructions will become shorter once this is available from the Docker Registry*
+
+Clone the repo using 
+```
+git clone --recurse-submodules https://github.com/robinp7720/Oblecto.git
+```
+After the clone is complete, change directories to the repo and build the container with the following
+```
+docker build -t oblecto .
+```
+After building, go to the directory where you want to store configuration files and assets
+
+ *Optional:* edit/create `config.json` in the directory you plan on initializing Oblecto in, if you want to edit Oblecto configuration
+
+Next, you can generate configuration files with 
+```
+docker run --rm -v "$PWD:/etc/oblecto" oblecto /bin/bash -c "node /build/dist/bin/oblecto init && node /build/dist/bin/oblecto init database"
+```
+
+After the files are generated, they will appear in your current directory, unless you changed `$PWD`
+
+Lastly, the following following `docker-compose` configuration can be used, after changing all directories in the brackets.
+```yaml
+    oblecto:
+        image: oblecto
+        restart: unless-stopped
+        ports:
+            - "8080:8080"
+            - "9131:9131"
+            - "9132:9132"
+        volumes:
+            - "[movie directory]:/mnt/Movies/:ro"
+            - "[show directory]:/mnt/Shows/:ro"
+            - "[folder from init]:/etc/oblecto"
+```
+
+After starting the server you may need to create an account. This can be done with
+```
+docker-compose exec oblecto node /build/dist/bin/oblecto.js adduser [username] [password] [name] [email]
+```
 
 # Configuration
 After the installation of Oblecto, Oblecto must be configured to define the location of your media libraries and the credentials the MySQL database.
