@@ -13,3 +13,6 @@ If you wish to use mysql as a database backend instead of sqlite, you must find 
     "database": "Oblecto"
 },
 ```
+
+### Why use MySQL as a database backend?
+Oblecto does not yet support all available features with the sqlite database backend. Using MySQL may also increasing indexing and retrieval speeds.
