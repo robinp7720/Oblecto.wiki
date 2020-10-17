@@ -12,12 +12,13 @@ sudo npm install -g oblecto --unsafe-perm
 >**--unsafe-perm** is required as bcrypt need to be compiled on the host machine. bcrypt is used for password authentication.
 
 This will install Oblecto to your path, making the ```oblecto``` command available to you. Now you must setup the config files and databases.  If you wish to use a mysql database, edit /etc/oblecto/config.json before running ```oblecto init database```.
+
 ```bash
 sudo mkdir /etc/oblecto/
 sudo chown $USER:$USER /etc/oblecto/
 oblecto init
 oblecto init database
-``
+```
 
 To start Oblecto, run:
 ```
@@ -46,7 +47,7 @@ sudo mkdir /etc/oblecto/
 sudo chown $USER:$USER /etc/oblecto/
 ./dist/bin/oblecto.js init
 ./dist/bin/oblecto.js init database
-``
+```
 
 Now to start Oblecto, run
 
