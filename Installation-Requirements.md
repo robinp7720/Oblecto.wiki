@@ -25,8 +25,6 @@ cd /usr/ports/lang/python && make install clean
 cd /usr/ports/multimedia/py-guessit && make install clean
 ```
 
-When installing ffmpeg, be sure to enable ```LAME``` support if you wish to make use of remuxing and transcoding. The pre-built package available through the ```pkg``` utility does not provide LAME support. LAME is required for the mp3 codec which is the default audio codec used within Oblecto.
-
 > several header files are located in the wrong location on freebsd/freenas. Without the files in the correct location native bindings will not be able to compile
 
 To fix this we can create a symlink the header files from their location in ```/usr/local/include/``` to ```/usr/include/``` using 
