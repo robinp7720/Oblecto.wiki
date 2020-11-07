@@ -1,5 +1,3 @@
-Episode scanning is done through [epinfer](https://github.com/skerit/epinfer) to match episodes. Epinfer extracts episode and seasons numbers along with dates and tv show names from the file name. If epinfer fails to extract the correct show name, it will use the name of the directory in which the file is located.
-
 The recommended file layout:
 ```
 Show name (First aired year)
