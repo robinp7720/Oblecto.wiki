@@ -14,11 +14,11 @@ The Flash (2014)
 ````
 
 The year isn't specifically required but can remove confusion between two similarly named shows during identification.
-If there the show name is unique, then the year can be safely ignored.
+If the show name is unique, then the year can be safely ignored.
 
 ```
 Stargate SG-1
 | - Stargate SG-1 S1E1.mp4
 ```
 
-Specifying the year may greatly reduce misidentified shows. For example, episodes labeled as "Docter Who" may get identified as the 2005 version, instead of the indented 1963 version. To prevent this, labeling the show as "Doctor Who (1963)" will prevent the mis-identification.
+Specifying the year may greatly reduce misidentified shows. For example, episodes labeled as "Docter Who" may get identified as the 2005 version, instead of the intended 1963 version. To prevent this, labeling the show as "Doctor Who (1963)" will prevent the mis-identification.
