@@ -25,9 +25,7 @@ cd /usr/ports/lang/python && make install clean
 cd /usr/ports/multimedia/py-guessit && make install clean
 ```
 
-> several header files are located in the wrong location on freebsd/freenas. Without the files in the correct location native bindings will not be able to compile
-
-To fix this we can create a symlink the header files from their location in ```/usr/local/include/``` to ```/usr/include/``` using 
+Several header files are located in the wrong location on freebsd/freenas. Without the files in the correct location native bindings will not be able to compile to fix this we can create symlinks from the header locations in ```/usr/local/include/``` to ```/usr/include/``` using 
 ```
 ln -s /usr/local/include/avahi-compat-libdns_sd/dns_sd.h /usr/include/dns_sd.h
 ln -s /usr/local/include/vips /usr/include/vips
