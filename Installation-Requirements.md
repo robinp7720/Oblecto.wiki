@@ -1,11 +1,16 @@
 ## Archlinux
 ```
-pacman -S ffmpeg avahi nodejs npm node-gyp
+pacman -S ffmpeg avahi nodejs npm node-gyp libvips
 ```
 
 ## Fedora
 ```
 dnf install ffmpeg avahi-compat-libdns_sd-devel nodejs
+```
+
+## Debian
+```
+apt install ffmpeg nodejs npm libvips-tools libvips-dev
 ```
 
 ## FreeBSD/FreeNAS
