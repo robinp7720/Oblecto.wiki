@@ -8,9 +8,9 @@ pacman -S ffmpeg avahi nodejs npm node-gyp libvips
 dnf install ffmpeg avahi-compat-libdns_sd-devel nodejs
 ```
 
-## Debian
+## Debian/Ubuntu
 ```
-apt install ffmpeg nodejs npm libvips-tools libvips-dev
+apt install ffmpeg nodejs npm libvips-tools libvips-dev python3-guessit
 ```
 
 ## FreeBSD/FreeNAS
