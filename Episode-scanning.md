@@ -1,22 +1,5 @@
-The recommended file layout:
-```
-Show name (First aired year)
-| - Show name (First aired year) E{episode number}S{season number}.{extension}
-```
+Oblecto really doesn't care how your media is organized.
+As long as the series name, season and episode is in the path of the media file, Oblecto should be able to identify it.
 
-
-For example: 
-```
-The Flash (2014)
-| - The Flash (2014) S1E1.mp4
-````
-
-The year isn't specifically required but can remove confusion between two similarly named shows during identification.
-If the show name is unique, then the year can be safely ignored.
-
-```
-Stargate SG-1
-| - Stargate SG-1 S1E1.mp4
-```
-
-Specifying the year may greatly reduce misidentified shows. For example, episodes labeled as "Docter Who" may get identified as the 2005 version, instead of the intended 1963 version. To prevent this, labeling the show as "Doctor Who (1963)" will prevent the mis-identification.
+All media files belonging to an episode are aggregated, such that they can be selected as "different qualities" or "alternative versions".
+Unlike with alternative media servers such as Jellyfin, Oblecto will never show duplicated entries of an episode.
